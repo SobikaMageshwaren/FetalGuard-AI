@@ -1,0 +1,3001 @@
+patient_id,summary
+0,"Patient ID: 0
+- Age: 40.0 years
+- BMI: 26.31218138510297
+- Systolic BP: 105.06772058769002 mmHg
+- Diastolic BP: 60.0 mmHg
+- Hemoglobin: 11.55640461814586
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.0506097892564541
+- Synthetic CRL: 7.089251456377458
+- Synthetic Head Circumference: 20.75779823100341
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+1,"Patient ID: 1
+- Age: 24.0 years
+- BMI: 28.734955463959253
+- Systolic BP: 118.87809679696544 mmHg
+- Diastolic BP: 68.70398396314262 mmHg
+- Hemoglobin: 10.930056869677628
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.0597236502974077
+- Synthetic CRL: 7.592875537789458
+- Synthetic Head Circumference: 20.64374190408633
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+2,"Patient ID: 2
+- Age: 20.0 years
+- BMI: 21.701172171700694
+- Systolic BP: 138.68140646245746 mmHg
+- Diastolic BP: 70.13420813158451 mmHg
+- Hemoglobin: 11.152760610620067
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.0567920659994908
+- Synthetic CRL: 7.50511238193921
+- Synthetic Head Circumference: 20.219083110507643
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+3,"Patient ID: 3
+- Age: 40.0 years
+- BMI: 32.56766373069689
+- Systolic BP: 116.55876761199409 mmHg
+- Diastolic BP: 100.0 mmHg
+- Hemoglobin: 13.553149721763196
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.072156614754005
+- Synthetic Head Circumference: 20.19223232786415
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+4,"Patient ID: 4
+- Age: 31.0 years
+- BMI: 27.92471214958437
+- Systolic BP: 110.75271020605284 mmHg
+- Diastolic BP: 71.44208454834585 mmHg
+- Hemoglobin: 10.632852844436606
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.218873467583959
+- Synthetic Head Circumference: 21.117952342304875
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+5,"Patient ID: 5
+- Age: 40.0 years
+- BMI: 26.52232758254595
+- Systolic BP: 112.57095053200086 mmHg
+- Diastolic BP: 65.85275436619581 mmHg
+- Hemoglobin: 10.37010694932899
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.271084791575851
+- Synthetic Head Circumference: 21.287823149013647
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+6,"Patient ID: 6
+- Age: 19.0 years
+- BMI: 21.51622922027326
+- Systolic BP: 113.02913805269888 mmHg
+- Diastolic BP: 97.09778282376416 mmHg
+- Hemoglobin: 10.978584463735643
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.266487463564025
+- Synthetic Head Circumference: 21.227508423749946
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+7,"Patient ID: 7
+- Age: 30.0 years
+- BMI: 29.168355868134423
+- Systolic BP: 112.8781955122444 mmHg
+- Diastolic BP: 85.16655838984596 mmHg
+- Hemoglobin: 10.220759938152211
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.036913780747241
+- Synthetic Head Circumference: 20.16314444726434
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+8,"Patient ID: 8
+- Age: 45.0 years
+- BMI: 26.591036562524504
+- Systolic BP: 129.31842104190457 mmHg
+- Diastolic BP: 93.29588529477668 mmHg
+- Hemoglobin: 11.506043962126714
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.263312577139742
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+9,"Patient ID: 9
+- Age: 30.0 years
+- BMI: 24.31770587966584
+- Systolic BP: 158.64572916673532 mmHg
+- Diastolic BP: 68.33102448045642 mmHg
+- Hemoglobin: 9.975363721720775
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.128053738111459
+- Synthetic Head Circumference: 21.9173810958156
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+10,"Patient ID: 10
+- Age: 40.0 years
+- BMI: 19.0
+- Systolic BP: 127.60814198694489 mmHg
+- Diastolic BP: 88.41858278020888 mmHg
+- Hemoglobin: 12.026242763599535
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.080733368212784
+- Synthetic Head Circumference: 21.006118506044757
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+11,"Patient ID: 11
+- Age: 36.0 years
+- BMI: 21.80506062022908
+- Systolic BP: 128.50715515599575 mmHg
+- Diastolic BP: 98.94081361805635 mmHg
+- Hemoglobin: 11.36497432144262
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.16621181732435
+- Synthetic Head Circumference: 20.64562373489472
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+12,"Patient ID: 12
+- Age: 30.0 years
+- BMI: 28.20253613036929
+- Systolic BP: 160.0 mmHg
+- Diastolic BP: 79.71006298596296 mmHg
+- Hemoglobin: 10.962365535373964
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.2033163961041256
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+13,"Patient ID: 13
+- Age: 44.0 years
+- BMI: 21.126436076498173
+- Systolic BP: 128.2618532871614 mmHg
+- Diastolic BP: 92.44198020454752 mmHg
+- Hemoglobin: 10.70605972750746
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.006619856286976
+- Synthetic Head Circumference: 21.715193921031197
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+14,"Patient ID: 14
+- Age: 23.0 years
+- BMI: 34.12081348665686
+- Systolic BP: 145.04314405482137 mmHg
+- Diastolic BP: 62.15657126708901 mmHg
+- Hemoglobin: 11.230825722943791
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.50660472942984
+- Synthetic Head Circumference: 20.48128209384319
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+15,"Patient ID: 15
+- Age: 30.0 years
+- BMI: 20.98748580389895
+- Systolic BP: 137.37517634686546 mmHg
+- Diastolic BP: 63.00948440350847 mmHg
+- Hemoglobin: 13.594861610416014
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.262102465150496
+- Synthetic Head Circumference: 20.434179320866967
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+16,"Patient ID: 16
+- Age: 23.0 years
+- BMI: 19.0
+- Systolic BP: 160.0 mmHg
+- Diastolic BP: 80.37770814998049 mmHg
+- Hemoglobin: 9.643527548173951
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.423198754548729
+- Synthetic Head Circumference: 21.41799386511362
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+17,"Patient ID: 17
+- Age: 29.0 years
+- BMI: 30.875707708379757
+- Systolic BP: 117.46974322569122 mmHg
+- Diastolic BP: 62.87841029948781 mmHg
+- Hemoglobin: 12.5726147658664
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.104943097820234
+- Synthetic Head Circumference: 22.103477773205984
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+18,"Patient ID: 18
+- Age: 45.0 years
+- BMI: 34.11906462010241
+- Systolic BP: 122.3439728416956 mmHg
+- Diastolic BP: 89.84002085372535 mmHg
+- Hemoglobin: 13.1281614813895
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.387964310740028
+- Synthetic Head Circumference: 20.60524434306357
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+19,"Patient ID: 19
+- Age: 37.0 years
+- BMI: 30.83660695235419
+- Systolic BP: 105.531092946943 mmHg
+- Diastolic BP: 64.7948939655078 mmHg
+- Hemoglobin: 14.095784084244888
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.30144011320946
+- Synthetic Head Circumference: 21.87778252477688
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+20,"Patient ID: 20
+- Age: 34.0 years
+- BMI: 24.54604741432947
+- Systolic BP: 118.52735458274805 mmHg
+- Diastolic BP: 82.47081160157542 mmHg
+- Hemoglobin: 10.417203401434234
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.056347452872922
+- Synthetic Head Circumference: 20.99444327100266
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+21,"Patient ID: 21
+- Age: 20.0 years
+- BMI: 24.888158147880155
+- Systolic BP: 149.1070853339859 mmHg
+- Diastolic BP: 93.74495529671756 mmHg
+- Hemoglobin: 10.919233652126556
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.627099320963942
+- Synthetic Head Circumference: 21.69492507459435
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+22,"Patient ID: 22
+- Age: 25.0 years
+- BMI: 33.262121980288285
+- Systolic BP: 140.494730474246 mmHg
+- Diastolic BP: 82.96864509016979 mmHg
+- Hemoglobin: 10.572967984176367
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.0578368165642554
+- Synthetic CRL: 7.938386230190495
+- Synthetic Head Circumference: 20.444968668411107
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is High."
+23,"Patient ID: 23
+- Age: 21.0 years
+- BMI: 24.917903593247036
+- Systolic BP: 112.09668378324332 mmHg
+- Diastolic BP: 72.59188377396788 mmHg
+- Hemoglobin: 10.391053011658444
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.353114934347805
+- Synthetic Head Circumference: 21.874708072560733
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+24,"Patient ID: 24
+- Age: 44.0 years
+- BMI: 23.05559150839608
+- Systolic BP: 122.37327953088048 mmHg
+- Diastolic BP: 71.56915958621713 mmHg
+- Hemoglobin: 11.896606471476051
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.665179917714989
+- Synthetic Head Circumference: 20.527215679462127
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+25,"Patient ID: 25
+- Age: 18.0 years
+- BMI: 19.46252442794671
+- Systolic BP: 131.6553965692929 mmHg
+- Diastolic BP: 82.71836990436884 mmHg
+- Hemoglobin: 12.417530439371609
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.374250978639616
+- Synthetic Head Circumference: 21.392362249833425
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+26,"Patient ID: 26
+- Age: 45.0 years
+- BMI: 22.534574318749502
+- Systolic BP: 140.3886383089679 mmHg
+- Diastolic BP: 67.78748319570602 mmHg
+- Hemoglobin: 11.73618667689811
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.0731086567608331
+- Synthetic CRL: 8.1978839420431
+- Synthetic Head Circumference: 21.929527733295856
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+27,"Patient ID: 27
+- Age: 38.0 years
+- BMI: 19.0
+- Systolic BP: 122.48985814185484 mmHg
+- Diastolic BP: 91.12016615082705 mmHg
+- Hemoglobin: 11.27322753756169
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.210796050337099
+- Synthetic Head Circumference: 21.155450784908137
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+28,"Patient ID: 28
+- Age: 22.0 years
+- BMI: 22.478035137304296
+- Systolic BP: 141.04266859807294 mmHg
+- Diastolic BP: 91.6830064108446 mmHg
+- Hemoglobin: 11.464415052528
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.390555661740605
+- Synthetic Head Circumference: 21.26796474658715
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+29,"Patient ID: 29
+- Age: 19.0 years
+- BMI: 31.3466703434003
+- Systolic BP: 156.49582311687797 mmHg
+- Diastolic BP: 74.29585386454073 mmHg
+- Hemoglobin: 14.47013119277934
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.194155655034781
+- Synthetic Head Circumference: 21.10766619353668
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is High."
+30,"Patient ID: 30
+- Age: 23.0 years
+- BMI: 19.716732514773067
+- Systolic BP: 159.76205105469006 mmHg
+- Diastolic BP: 96.56528239250191 mmHg
+- Hemoglobin: 11.60379569665136
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.667543080806991
+- Synthetic Head Circumference: 21.72855071875136
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+31,"Patient ID: 31
+- Age: 22.0 years
+- BMI: 31.226432075500004
+- Systolic BP: 147.52791027075793 mmHg
+- Diastolic BP: 84.37887751360623 mmHg
+- Hemoglobin: 9.08944744189829
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.0618608303913155
+- Synthetic CRL: 7.63603001576641
+- Synthetic Head Circumference: 20.073364359131475
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is High."
+32,"Patient ID: 32
+- Age: 36.0 years
+- BMI: 19.0
+- Systolic BP: 158.44726143335157 mmHg
+- Diastolic BP: 71.82058166227958 mmHg
+- Hemoglobin: 12.269710271437134
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.193843881929236
+- Synthetic Head Circumference: 21.95477106684016
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+33,"Patient ID: 33
+- Age: 45.0 years
+- BMI: 25.89906937132349
+- Systolic BP: 158.06887832371717 mmHg
+- Diastolic BP: 88.28845360402573 mmHg
+- Hemoglobin: 12.52767110661476
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.52242040085956
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+34,"Patient ID: 34
+- Age: 18.0 years
+- BMI: 28.080740058357485
+- Systolic BP: 158.29732667402465 mmHg
+- Diastolic BP: 78.29023645263757 mmHg
+- Hemoglobin: 11.059331787979133
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.362295162891383
+- Synthetic Head Circumference: 20.87772992429925
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+35,"Patient ID: 35
+- Age: 21.0 years
+- BMI: 21.037920667141755
+- Systolic BP: 160.0 mmHg
+- Diastolic BP: 76.32534924644733 mmHg
+- Hemoglobin: 10.46244502026543
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.339737003331675
+- Synthetic Head Circumference: 20.543734338561844
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+36,"Patient ID: 36
+- Age: 25.0 years
+- BMI: 29.236873313246537
+- Systolic BP: 121.55223030589872 mmHg
+- Diastolic BP: 100.0 mmHg
+- Hemoglobin: 11.639340000064466
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.093795272015733
+- Synthetic CRL: 9.049277198994488
+- Synthetic Head Circumference: 21.296519492609846
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+37,"Patient ID: 37
+- Age: 36.0 years
+- BMI: 22.555575591456584
+- Systolic BP: 106.76902549495884 mmHg
+- Diastolic BP: 85.0554041849075 mmHg
+- Hemoglobin: 12.326670760513636
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.190008296660161
+- Synthetic Head Circumference: 21.629478414671222
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+38,"Patient ID: 38
+- Age: 25.0 years
+- BMI: 28.148210485666347
+- Systolic BP: 158.19960008439153 mmHg
+- Diastolic BP: 71.93746775931604 mmHg
+- Hemoglobin: 9.473611052081438
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.4046315660268816
+- Synthetic Head Circumference: 20.158243236656222
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is High."
+39,"Patient ID: 39
+- Age: 19.0 years
+- BMI: 19.0
+- Systolic BP: 101.50398225765728 mmHg
+- Diastolic BP: 86.95177426862413 mmHg
+- Hemoglobin: 10.599983546872132
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.244493489610129
+- Synthetic Head Circumference: 20.317120222278263
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+40,"Patient ID: 40
+- Age: 43.0 years
+- BMI: 19.0
+- Systolic BP: 125.21999585465908 mmHg
+- Diastolic BP: 91.39562551913244 mmHg
+- Hemoglobin: 12.166481922054762
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.067714031371878
+- Synthetic CRL: 8.074604875620956
+- Synthetic Head Circumference: 21.50415307457478
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+41,"Patient ID: 41
+- Age: 22.0 years
+- BMI: 26.870280110066123
+- Systolic BP: 151.14623221830303 mmHg
+- Diastolic BP: 77.69718353767698 mmHg
+- Hemoglobin: 11.470072167386135
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 6.992382296718277
+- Synthetic Head Circumference: 20.61067166131935
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+42,"Patient ID: 42
+- Age: 28.0 years
+- BMI: 26.00200609860708
+- Systolic BP: 116.0200122370928 mmHg
+- Diastolic BP: 82.28297168966492 mmHg
+- Hemoglobin: 11.268431225042956
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.26732859750564
+- Synthetic Head Circumference: 21.4253623436752
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+43,"Patient ID: 43
+- Age: 18.0 years
+- BMI: 23.7097690916142
+- Systolic BP: 117.6770334748916 mmHg
+- Diastolic BP: 69.47495378825462 mmHg
+- Hemoglobin: 9.0
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.075725791609337
+- Synthetic Head Circumference: 21.293373353290573
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is High."
+44,"Patient ID: 44
+- Age: 45.0 years
+- BMI: 22.12102043531134
+- Systolic BP: 100.112238592683 mmHg
+- Diastolic BP: 98.79261125111582 mmHg
+- Hemoglobin: 12.30846107611987
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.595646026616857
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+45,"Patient ID: 45
+- Age: 24.0 years
+- BMI: 25.73997327534943
+- Systolic BP: 135.21516504186673 mmHg
+- Diastolic BP: 76.89828506731986 mmHg
+- Hemoglobin: 11.920441510833603
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.454144739200757
+- Synthetic Head Circumference: 20.97982566776472
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+46,"Patient ID: 46
+- Age: 35.0 years
+- BMI: 21.06703296538141
+- Systolic BP: 119.07282061179274 mmHg
+- Diastolic BP: 64.00211062501995 mmHg
+- Hemoglobin: 11.875520492977016
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.545136048088241
+- Synthetic Head Circumference: 20.631152976855464
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+47,"Patient ID: 47
+- Age: 26.0 years
+- BMI: 25.350444372287814
+- Systolic BP: 140.6394547737748 mmHg
+- Diastolic BP: 94.12431046896798 mmHg
+- Hemoglobin: 14.859987600628966
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.0615297594861267
+- Synthetic CRL: 7.865750333081719
+- Synthetic Head Circumference: 20.940974893711505
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+48,"Patient ID: 48
+- Age: 20.0 years
+- BMI: 29.50992065936306
+- Systolic BP: 126.00626533630076 mmHg
+- Diastolic BP: 93.6905064200558 mmHg
+- Hemoglobin: 10.974902863789062
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.596775872851088
+- Synthetic Head Circumference: 21.14892799629969
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+49,"Patient ID: 49
+- Age: 31.0 years
+- BMI: 25.90917162582377
+- Systolic BP: 135.44898140606537 mmHg
+- Diastolic BP: 68.02934146520448 mmHg
+- Hemoglobin: 11.38563405100309
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.316915989986856
+- Synthetic Head Circumference: 20.727642180905026
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+50,"Patient ID: 50
+- Age: 25.0 years
+- BMI: 24.201277655820533
+- Systolic BP: 146.05902329411128 mmHg
+- Diastolic BP: 74.1563387017574 mmHg
+- Hemoglobin: 10.550688771835908
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.289293780326976
+- Synthetic Head Circumference: 21.66672684741764
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+51,"Patient ID: 51
+- Age: 29.0 years
+- BMI: 29.8702434032206
+- Systolic BP: 150.39154428682443 mmHg
+- Diastolic BP: 86.97462538933303 mmHg
+- Hemoglobin: 11.03344369520278
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.053246762206292
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+52,"Patient ID: 52
+- Age: 18.0 years
+- BMI: 28.301660110376964
+- Systolic BP: 150.48090034061636 mmHg
+- Diastolic BP: 74.457671351019 mmHg
+- Hemoglobin: 10.275095314411727
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.354288489397493
+- Synthetic Head Circumference: 20.8374637745307
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is High."
+53,"Patient ID: 53
+- Age: 36.0 years
+- BMI: 32.0896239377724
+- Systolic BP: 146.4965336268369 mmHg
+- Diastolic BP: 74.81076271252239 mmHg
+- Hemoglobin: 11.513956627162193
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.562497875319268
+- Synthetic Head Circumference: 21.1693207845136
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+54,"Patient ID: 54
+- Age: 28.0 years
+- BMI: 27.57597094575329
+- Systolic BP: 135.69901941197364 mmHg
+- Diastolic BP: 63.19893498587729 mmHg
+- Hemoglobin: 11.547420605970853
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.013162911741145
+- Synthetic Head Circumference: 22.072337676317197
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+55,"Patient ID: 55
+- Age: 30.0 years
+- BMI: 31.443998844951118
+- Systolic BP: 111.36009636841888 mmHg
+- Diastolic BP: 93.77208180876988 mmHg
+- Hemoglobin: 13.074307359425276
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.649226428121609
+- Synthetic Head Circumference: 21.56950341349151
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+56,"Patient ID: 56
+- Age: 39.0 years
+- BMI: 26.78610936577453
+- Systolic BP: 97.21408230246104 mmHg
+- Diastolic BP: 69.54823708764678 mmHg
+- Hemoglobin: 12.683342815492765
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.2008247659183855
+- Synthetic Head Circumference: 21.010050264574453
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+57,"Patient ID: 57
+- Age: 34.0 years
+- BMI: 26.352784219147733
+- Systolic BP: 100.11354351881184 mmHg
+- Diastolic BP: 73.87755242699527 mmHg
+- Hemoglobin: 9.715816069385932
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.0565875735815999
+- Synthetic CRL: 7.602810321572627
+- Synthetic Head Circumference: 21.87376635781501
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+58,"Patient ID: 58
+- Age: 33.0 years
+- BMI: 20.55265560380242
+- Systolic BP: 97.01487578722949 mmHg
+- Diastolic BP: 90.14228586493056 mmHg
+- Hemoglobin: 10.842904153738855
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.8132226584356435
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Medium."
+59,"Patient ID: 59
+- Age: 29.0 years
+- BMI: 34.69809378014673
+- Systolic BP: 106.14292219809244 mmHg
+- Diastolic BP: 87.10886503456888 mmHg
+- Hemoglobin: 12.588908142321174
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.0622285776476392
+- Synthetic CRL: 8.049233684965852
+- Synthetic Head Circumference: 21.41498665411086
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+60,"Patient ID: 60
+- Age: 43.0 years
+- BMI: 23.64680782959545
+- Systolic BP: 111.420051962018 mmHg
+- Diastolic BP: 60.0 mmHg
+- Hemoglobin: 9.834874551123043
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.113912515363909
+- Synthetic CRL: 10.164832172011153
+- Synthetic Head Circumference: 23.194155404917773
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+61,"Patient ID: 61
+- Age: 38.0 years
+- BMI: 25.61933486886121
+- Systolic BP: 101.66505529220008 mmHg
+- Diastolic BP: 91.09030492914044 mmHg
+- Hemoglobin: 13.261451203531212
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.252623918558042
+- Synthetic Head Circumference: 20.70835180204735
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Medium."
+62,"Patient ID: 62
+- Age: 27.0 years
+- BMI: 32.01250499118937
+- Systolic BP: 131.29979727919286 mmHg
+- Diastolic BP: 91.9143007863221 mmHg
+- Hemoglobin: 9.0
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.42895226663416
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+63,"Patient ID: 63
+- Age: 39.0 years
+- BMI: 21.16976190018865
+- Systolic BP: 122.93705928410726 mmHg
+- Diastolic BP: 88.10459377625119 mmHg
+- Hemoglobin: 10.309450488144098
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.169187416039411
+- Synthetic Head Circumference: 21.72091313551594
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+64,"Patient ID: 64
+- Age: 18.0 years
+- BMI: 22.9382664331759
+- Systolic BP: 149.31007906448184 mmHg
+- Diastolic BP: 74.12060099285529 mmHg
+- Hemoglobin: 13.286712571221178
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.424652025749735
+- Synthetic Head Circumference: 20.563474800483853
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+65,"Patient ID: 65
+- Age: 36.0 years
+- BMI: 29.90759808850114
+- Systolic BP: 118.98903818341736 mmHg
+- Diastolic BP: 86.56670384502952 mmHg
+- Hemoglobin: 9.46230708277466
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.0636312634591786
+- Synthetic CRL: 7.857472694438839
+- Synthetic Head Circumference: 20.39905238591464
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+66,"Patient ID: 66
+- Age: 21.0 years
+- BMI: 29.10080789157347
+- Systolic BP: 156.03398701639324 mmHg
+- Diastolic BP: 88.03659018904926 mmHg
+- Hemoglobin: 11.026796265064606
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.199171885420485
+- Synthetic Head Circumference: 20.88208923428096
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+67,"Patient ID: 67
+- Age: 45.0 years
+- BMI: 21.522265475952224
+- Systolic BP: 159.40472261482637 mmHg
+- Diastolic BP: 98.38723748212496 mmHg
+- Hemoglobin: 10.8454465232235
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.360760007438679
+- Synthetic Head Circumference: 20.88579925855168
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+68,"Patient ID: 68
+- Age: 29.0 years
+- BMI: 28.490589850219152
+- Systolic BP: 149.48231757468616 mmHg
+- Diastolic BP: 60.0 mmHg
+- Hemoglobin: 9.28555982113169
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.2406991853905955
+- Synthetic Head Circumference: 20.828833390343963
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+69,"Patient ID: 69
+- Age: 27.0 years
+- BMI: 28.470583396610973
+- Systolic BP: 119.88326152476267 mmHg
+- Diastolic BP: 100.0 mmHg
+- Hemoglobin: 10.60490732373044
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.563475954211726
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+70,"Patient ID: 70
+- Age: 34.0 years
+- BMI: 33.059962581747406
+- Systolic BP: 127.42712379768984 mmHg
+- Diastolic BP: 95.21284478187243 mmHg
+- Hemoglobin: 10.345056414394596
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.0590926698778297
+- Synthetic CRL: 7.802203360228368
+- Synthetic Head Circumference: 20.28484603620675
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+71,"Patient ID: 71
+- Age: 18.0 years
+- BMI: 27.99568299365802
+- Systolic BP: 119.4199203885059 mmHg
+- Diastolic BP: 89.46559517179283 mmHg
+- Hemoglobin: 12.526422526223634
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.061053964160062
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+72,"Patient ID: 72
+- Age: 27.0 years
+- BMI: 38.0
+- Systolic BP: 107.95328923271568 mmHg
+- Diastolic BP: 78.41500883279218 mmHg
+- Hemoglobin: 10.131662149110868
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.0621072444688003
+- Synthetic CRL: 7.62143061181796
+- Synthetic Head Circumference: 20.8779038758917
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+73,"Patient ID: 73
+- Age: 34.0 years
+- BMI: 23.492178996147683
+- Systolic BP: 101.03309652950006 mmHg
+- Diastolic BP: 90.18071195087444 mmHg
+- Hemoglobin: 11.769752687847172
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.410552360463847
+- Synthetic Head Circumference: 22.33860875750601
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+74,"Patient ID: 74
+- Age: 19.0 years
+- BMI: 21.48514937966528
+- Systolic BP: 101.22143233069984 mmHg
+- Diastolic BP: 88.62884377145826 mmHg
+- Hemoglobin: 12.706586369420087
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.618099383206931
+- Synthetic Head Circumference: 22.288904514452057
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+75,"Patient ID: 75
+- Age: 30.0 years
+- BMI: 26.246361845385625
+- Systolic BP: 100.81332897346286 mmHg
+- Diastolic BP: 72.54225292947095 mmHg
+- Hemoglobin: 10.98259507952162
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 6.866751561704597
+- Synthetic Head Circumference: 22.89606840777408
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+76,"Patient ID: 76
+- Age: 36.0 years
+- BMI: 22.91078645023134
+- Systolic BP: 96.80231437709978 mmHg
+- Diastolic BP: 60.0 mmHg
+- Hemoglobin: 9.0
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.4464544512058115
+- Synthetic Head Circumference: 20.499251949930105
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+77,"Patient ID: 77
+- Age: 27.0 years
+- BMI: 19.0
+- Systolic BP: 117.49755311522114 mmHg
+- Diastolic BP: 62.259824719796526 mmHg
+- Hemoglobin: 12.10905071072384
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.433984762472411
+- Synthetic Head Circumference: 20.284561582789756
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+78,"Patient ID: 78
+- Age: 45.0 years
+- BMI: 19.0
+- Systolic BP: 139.74574016484632 mmHg
+- Diastolic BP: 97.03482548631727 mmHg
+- Hemoglobin: 12.370789697727655
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 6.918283880011333
+- Synthetic Head Circumference: 21.22529224694993
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+79,"Patient ID: 79
+- Age: 41.0 years
+- BMI: 22.1192280153642
+- Systolic BP: 121.2953594057415 mmHg
+- Diastolic BP: 72.67421419135522 mmHg
+- Hemoglobin: 9.743066647205987
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.046234165272237
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+80,"Patient ID: 80
+- Age: 34.0 years
+- BMI: 27.940956226742934
+- Systolic BP: 139.20121116065502 mmHg
+- Diastolic BP: 61.84554865753473 mmHg
+- Hemoglobin: 11.715027720799055
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.143247549601914
+- Synthetic Head Circumference: 20.77534189108417
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+81,"Patient ID: 81
+- Age: 20.0 years
+- BMI: 27.42590446007519
+- Systolic BP: 144.37667690849742 mmHg
+- Diastolic BP: 96.58442056602392 mmHg
+- Hemoglobin: 12.64006565568956
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.0750592411240592
+- Synthetic CRL: 8.777898344185775
+- Synthetic Head Circumference: 21.717876098753045
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+82,"Patient ID: 82
+- Age: 19.0 years
+- BMI: 24.4886982720465
+- Systolic BP: 129.63779577408545 mmHg
+- Diastolic BP: 66.35211550642002 mmHg
+- Hemoglobin: 11.548379006406131
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.3939717955066895
+- Synthetic Head Circumference: 21.767763442818147
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+83,"Patient ID: 83
+- Age: 22.0 years
+- BMI: 19.0
+- Systolic BP: 123.46258669703192 mmHg
+- Diastolic BP: 63.100068298717055 mmHg
+- Hemoglobin: 12.729116540803467
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.372698333342202
+- Synthetic Head Circumference: 20.034828626548787
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+84,"Patient ID: 84
+- Age: 41.0 years
+- BMI: 19.0
+- Systolic BP: 160.0 mmHg
+- Diastolic BP: 79.32112637665658 mmHg
+- Hemoglobin: 10.916014364509987
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.221189536165821
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+85,"Patient ID: 85
+- Age: 40.0 years
+- BMI: 32.03958736895317
+- Systolic BP: 139.50793294632462 mmHg
+- Diastolic BP: 90.45161902427944 mmHg
+- Hemoglobin: 11.68334850016975
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.055051742137531
+- Synthetic Head Circumference: 22.191029282568785
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+86,"Patient ID: 86
+- Age: 45.0 years
+- BMI: 19.0
+- Systolic BP: 121.24651749862493 mmHg
+- Diastolic BP: 93.65459038691958 mmHg
+- Hemoglobin: 13.116475416832683
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.057163043040741
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+87,"Patient ID: 87
+- Age: 22.0 years
+- BMI: 19.0
+- Systolic BP: 123.98000084325358 mmHg
+- Diastolic BP: 92.60531892632514 mmHg
+- Hemoglobin: 11.399275371467418
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.158372451868867
+- Synthetic Head Circumference: 20.68558020533024
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+88,"Patient ID: 88
+- Age: 45.0 years
+- BMI: 24.968462394558628
+- Systolic BP: 128.39778141886433 mmHg
+- Diastolic BP: 68.40289018656648 mmHg
+- Hemoglobin: 12.412334785384884
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.077539268066553
+- Synthetic Head Circumference: 20.88111856861812
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+89,"Patient ID: 89
+- Age: 24.0 years
+- BMI: 32.849231408797195
+- Systolic BP: 122.52619680070023 mmHg
+- Diastolic BP: 86.88803883564991 mmHg
+- Hemoglobin: 12.310376727612434
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.254352352428694
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+90,"Patient ID: 90
+- Age: 23.0 years
+- BMI: 24.375148260986524
+- Systolic BP: 111.54328332816104 mmHg
+- Diastolic BP: 81.58391379887827 mmHg
+- Hemoglobin: 14.001705803138709
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.1061515619452248
+- Synthetic CRL: 9.733193753409054
+- Synthetic Head Circumference: 22.096671671764128
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+91,"Patient ID: 91
+- Age: 31.0 years
+- BMI: 28.950695614309392
+- Systolic BP: 108.56020385382448 mmHg
+- Diastolic BP: 86.4918411544301 mmHg
+- Hemoglobin: 11.588143577454026
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.370944760045909
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+92,"Patient ID: 92
+- Age: 35.0 years
+- BMI: 26.60414171688497
+- Systolic BP: 119.23898292300542 mmHg
+- Diastolic BP: 95.82303573976056 mmHg
+- Hemoglobin: 12.41011361749468
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.0611669635808373
+- Synthetic CRL: 7.512074134393334
+- Synthetic Head Circumference: 21.67273520727955
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+93,"Patient ID: 93
+- Age: 18.0 years
+- BMI: 19.0
+- Systolic BP: 156.18234540216713 mmHg
+- Diastolic BP: 81.60815482919598 mmHg
+- Hemoglobin: 11.707170005892197
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.427872221484693
+- Synthetic Head Circumference: 21.799032281176583
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+94,"Patient ID: 94
+- Age: 35.0 years
+- BMI: 22.19625116464413
+- Systolic BP: 98.29223212821266 mmHg
+- Diastolic BP: 75.77288314563307 mmHg
+- Hemoglobin: 11.122316644120772
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.069760107536377
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+95,"Patient ID: 95
+- Age: 32.0 years
+- BMI: 34.7831192204868
+- Systolic BP: 94.05861119210245 mmHg
+- Diastolic BP: 97.98443523890302 mmHg
+- Hemoglobin: 9.570472930695836
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.0675417365886493
+- Synthetic CRL: 7.945118762547804
+- Synthetic Head Circumference: 21.10313734102857
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+96,"Patient ID: 96
+- Age: 19.0 years
+- BMI: 21.567438383498143
+- Systolic BP: 140.64683347245042 mmHg
+- Diastolic BP: 94.09957294502064 mmHg
+- Hemoglobin: 13.132341593645002
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.09884159666322
+- Synthetic Head Circumference: 21.717081386363805
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is High."
+97,"Patient ID: 97
+- Age: 23.0 years
+- BMI: 25.123700798255225
+- Systolic BP: 117.11049405965512 mmHg
+- Diastolic BP: 80.66411330810584 mmHg
+- Hemoglobin: 12.820886867413234
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.0546758030509313
+- Synthetic CRL: 7.640058030650533
+- Synthetic Head Circumference: 22.798092965391067
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+98,"Patient ID: 98
+- Age: 30.0 years
+- BMI: 21.918157681854773
+- Systolic BP: 119.1817091716002 mmHg
+- Diastolic BP: 81.33321034756678 mmHg
+- Hemoglobin: 11.579160084990518
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 6.947162371827129
+- Synthetic Head Circumference: 21.555408580713923
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+99,"Patient ID: 99
+- Age: 33.0 years
+- BMI: 38.0
+- Systolic BP: 126.1171024571183 mmHg
+- Diastolic BP: 70.29738744179836 mmHg
+- Hemoglobin: 11.074885560446347
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.256264550232498
+- Synthetic Head Circumference: 21.429738631213667
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+100,"Patient ID: 100
+- Age: 38.0 years
+- BMI: 29.458815852531583
+- Systolic BP: 129.62080289441923 mmHg
+- Diastolic BP: 100.0 mmHg
+- Hemoglobin: 10.78831527520088
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 6.830539721426178
+- Synthetic Head Circumference: 21.836753213382146
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+101,"Patient ID: 101
+- Age: 20.0 years
+- BMI: 20.046625326361355
+- Systolic BP: 137.37558142482663 mmHg
+- Diastolic BP: 92.7685745664028 mmHg
+- Hemoglobin: 10.129838774156502
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.21577794249735
+- Synthetic Head Circumference: 20.981236505202045
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is High."
+102,"Patient ID: 102
+- Age: 29.0 years
+- BMI: 27.642736057488936
+- Systolic BP: 154.5574698399056 mmHg
+- Diastolic BP: 63.198601888940765 mmHg
+- Hemoglobin: 12.68625444285752
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.088588555684053
+- Synthetic Head Circumference: 21.22801797931415
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+103,"Patient ID: 103
+- Age: 18.0 years
+- BMI: 31.576507047627185
+- Systolic BP: 126.45291447456374 mmHg
+- Diastolic BP: 93.84268418165236 mmHg
+- Hemoglobin: 11.961588859639626
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.012453551174708
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is High."
+104,"Patient ID: 104
+- Age: 24.0 years
+- BMI: 27.35210250094303
+- Systolic BP: 153.24352743232987 mmHg
+- Diastolic BP: 60.29175568130286 mmHg
+- Hemoglobin: 10.525726087230469
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.0520249627701078
+- Synthetic CRL: 7.285438720848046
+- Synthetic Head Circumference: 21.329993103793864
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+105,"Patient ID: 105
+- Age: 37.0 years
+- BMI: 24.120882285092183
+- Systolic BP: 94.97167558362509 mmHg
+- Diastolic BP: 89.28329912233653 mmHg
+- Hemoglobin: 12.745195222202252
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.6809013549383955
+- Synthetic Head Circumference: 21.887938999582047
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Medium."
+106,"Patient ID: 106
+- Age: 18.0 years
+- BMI: 25.82666919274695
+- Systolic BP: 142.87504048880902 mmHg
+- Diastolic BP: 81.19777879154204 mmHg
+- Hemoglobin: 11.066024302545372
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.47629531967395
+- Synthetic Head Circumference: 21.43891784347765
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+107,"Patient ID: 107
+- Age: 44.0 years
+- BMI: 19.28806628646015
+- Systolic BP: 127.2148625959186 mmHg
+- Diastolic BP: 67.03713615171516 mmHg
+- Hemoglobin: 11.427810349475315
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.322889119648528
+- Synthetic Head Circumference: 21.836772128304315
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+108,"Patient ID: 108
+- Age: 33.0 years
+- BMI: 19.0
+- Systolic BP: 142.45429737550094 mmHg
+- Diastolic BP: 94.91014205251648 mmHg
+- Hemoglobin: 11.95535688749552
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 6.943094636085834
+- Synthetic Head Circumference: 21.35297449920936
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+109,"Patient ID: 109
+- Age: 19.0 years
+- BMI: 27.56971232540539
+- Systolic BP: 102.98538920730827 mmHg
+- Diastolic BP: 98.95926341711645 mmHg
+- Hemoglobin: 9.0
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 6.796484807921816
+- Synthetic Head Circumference: 21.18037080637117
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+110,"Patient ID: 110
+- Age: 45.0 years
+- BMI: 29.60637778428028
+- Systolic BP: 90.0 mmHg
+- Diastolic BP: 100.0 mmHg
+- Hemoglobin: 9.0
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.0154390222878105
+- Synthetic Head Circumference: 21.528796122955328
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+111,"Patient ID: 111
+- Age: 25.0 years
+- BMI: 26.058036129863645
+- Systolic BP: 160.0 mmHg
+- Diastolic BP: 69.3841700455981 mmHg
+- Hemoglobin: 10.559342086820978
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.2374747372905
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+112,"Patient ID: 112
+- Age: 34.0 years
+- BMI: 19.0
+- Systolic BP: 110.5513605827682 mmHg
+- Diastolic BP: 98.53077186669896 mmHg
+- Hemoglobin: 9.0
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 6.97689892275525
+- Synthetic Head Circumference: 20.73679672779224
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+113,"Patient ID: 113
+- Age: 45.0 years
+- BMI: 23.049154225813908
+- Systolic BP: 110.91691850053611 mmHg
+- Diastolic BP: 77.00173212270755 mmHg
+- Hemoglobin: 9.706400373695176
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.496493521346471
+- Synthetic Head Circumference: 21.35522238527104
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+114,"Patient ID: 114
+- Age: 24.0 years
+- BMI: 21.870470094447292
+- Systolic BP: 112.1893341364028 mmHg
+- Diastolic BP: 60.0 mmHg
+- Hemoglobin: 11.165458893726
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.141953277138676
+- Synthetic Head Circumference: 21.204526584523595
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+115,"Patient ID: 115
+- Age: 27.0 years
+- BMI: 24.94546206479092
+- Systolic BP: 110.44693315974789 mmHg
+- Diastolic BP: 60.87726417408074 mmHg
+- Hemoglobin: 10.859456773225917
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.217393311311543
+- Synthetic Head Circumference: 22.17901554239684
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+116,"Patient ID: 116
+- Age: 20.0 years
+- BMI: 27.651529768052654
+- Systolic BP: 155.42013255278914 mmHg
+- Diastolic BP: 79.30573845350875 mmHg
+- Hemoglobin: 11.204395927766232
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 6.8220597630269415
+- Synthetic Head Circumference: 20.59157998192771
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+117,"Patient ID: 117
+- Age: 19.0 years
+- BMI: 19.0
+- Systolic BP: 123.75842467186864 mmHg
+- Diastolic BP: 63.989698933417785 mmHg
+- Hemoglobin: 9.353351274605592
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.12715592256579
+- Synthetic Head Circumference: 21.54938672875067
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+118,"Patient ID: 118
+- Age: 31.0 years
+- BMI: 30.41094883865304
+- Systolic BP: 118.72391673151796 mmHg
+- Diastolic BP: 94.3152486911461 mmHg
+- Hemoglobin: 12.838920776301675
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.185515327528798
+- Synthetic Head Circumference: 20.36969893075761
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+119,"Patient ID: 119
+- Age: 40.0 years
+- BMI: 32.63961224115152
+- Systolic BP: 138.4000843240031 mmHg
+- Diastolic BP: 95.54013708596636 mmHg
+- Hemoglobin: 12.350038010773131
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.196169768437112
+- Synthetic Head Circumference: 21.611245207706933
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+120,"Patient ID: 120
+- Age: 30.0 years
+- BMI: 19.0
+- Systolic BP: 155.08017395031223 mmHg
+- Diastolic BP: 85.48093821655783 mmHg
+- Hemoglobin: 13.226107672322955
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.185024163274574
+- Synthetic Head Circumference: 20.88806713434064
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+121,"Patient ID: 121
+- Age: 39.0 years
+- BMI: 21.30760022133764
+- Systolic BP: 134.12047621759802 mmHg
+- Diastolic BP: 66.42271357821986 mmHg
+- Hemoglobin: 10.96057936032951
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.2529376634430305
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+122,"Patient ID: 122
+- Age: 25.0 years
+- BMI: 26.09211352061968
+- Systolic BP: 116.16421824046402 mmHg
+- Diastolic BP: 87.23693984240779 mmHg
+- Hemoglobin: 11.18808885514822
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.235471192788951
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+123,"Patient ID: 123
+- Age: 42.0 years
+- BMI: 21.571851610834795
+- Systolic BP: 116.15394645980987 mmHg
+- Diastolic BP: 85.5295828665295 mmHg
+- Hemoglobin: 12.913042958835312
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.455559102986951
+- Synthetic Head Circumference: 20.646558695009517
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+124,"Patient ID: 124
+- Age: 45.0 years
+- BMI: 19.0
+- Systolic BP: 102.29044862530051 mmHg
+- Diastolic BP: 90.35236742400816 mmHg
+- Hemoglobin: 12.90727724662751
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.454354637857312
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+125,"Patient ID: 125
+- Age: 31.0 years
+- BMI: 21.21095070353184
+- Systolic BP: 126.5048506548508 mmHg
+- Diastolic BP: 75.41473946449585 mmHg
+- Hemoglobin: 11.263001877605998
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.390825559543545
+- Synthetic Head Circumference: 20.50414979925849
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+126,"Patient ID: 126
+- Age: 42.0 years
+- BMI: 25.85127269489544
+- Systolic BP: 111.10077522448852 mmHg
+- Diastolic BP: 79.64596967683957 mmHg
+- Hemoglobin: 9.820756201436993
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.444952682862706
+- Synthetic Head Circumference: 21.12592699170608
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+127,"Patient ID: 127
+- Age: 18.0 years
+- BMI: 30.805498090053437
+- Systolic BP: 148.7943496799167 mmHg
+- Diastolic BP: 64.95188157467871 mmHg
+- Hemoglobin: 11.369194501694546
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.102118323253538
+- Synthetic Head Circumference: 21.657806314598208
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+128,"Patient ID: 128
+- Age: 28.0 years
+- BMI: 19.0
+- Systolic BP: 102.1580390000686 mmHg
+- Diastolic BP: 63.84376824855276 mmHg
+- Hemoglobin: 9.914131757121172
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.458560091802282
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+129,"Patient ID: 129
+- Age: 29.0 years
+- BMI: 19.723482225769946
+- Systolic BP: 142.65660397960357 mmHg
+- Diastolic BP: 88.1803353049228 mmHg
+- Hemoglobin: 9.95530916808535
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.373310929195654
+- Synthetic Head Circumference: 21.474618584027677
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+130,"Patient ID: 130
+- Age: 26.0 years
+- BMI: 20.9148755866605
+- Systolic BP: 100.34451462018556 mmHg
+- Diastolic BP: 95.41038963981028 mmHg
+- Hemoglobin: 10.68832151876597
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.0858122093523864
+- Synthetic CRL: 8.905073312951533
+- Synthetic Head Circumference: 22.31284739569781
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+131,"Patient ID: 131
+- Age: 28.0 years
+- BMI: 29.752415039135844
+- Systolic BP: 153.1634919426659 mmHg
+- Diastolic BP: 86.97503236905614 mmHg
+- Hemoglobin: 10.579660582817528
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.337656830642724
+- Synthetic Head Circumference: 20.432341974393427
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+132,"Patient ID: 132
+- Age: 27.0 years
+- BMI: 20.51003249670229
+- Systolic BP: 108.16736144677182 mmHg
+- Diastolic BP: 66.72798083992511 mmHg
+- Hemoglobin: 11.797634867366284
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.465506969930128
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+133,"Patient ID: 133
+- Age: 32.0 years
+- BMI: 31.426953016474062
+- Systolic BP: 101.23533172103755 mmHg
+- Diastolic BP: 92.43954824164882 mmHg
+- Hemoglobin: 10.604399603567868
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.143981489071647
+- Synthetic Head Circumference: 20.134893419835564
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+134,"Patient ID: 134
+- Age: 21.0 years
+- BMI: 24.778211809874144
+- Systolic BP: 150.4025092074896 mmHg
+- Diastolic BP: 66.67765506571253 mmHg
+- Hemoglobin: 9.640348923192088
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 6.8834988566807525
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is High."
+135,"Patient ID: 135
+- Age: 26.0 years
+- BMI: 25.051304514437412
+- Systolic BP: 159.4667190461453 mmHg
+- Diastolic BP: 67.85026573582601 mmHg
+- Hemoglobin: 11.17976970540012
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.200232211153852
+- Synthetic Head Circumference: 21.691930777537472
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+136,"Patient ID: 136
+- Age: 27.0 years
+- BMI: 22.210820250681373
+- Systolic BP: 92.60019064639944 mmHg
+- Diastolic BP: 100.0 mmHg
+- Hemoglobin: 10.742652353896268
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.15584623385904
+- Synthetic Head Circumference: 20.462656072360804
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+137,"Patient ID: 137
+- Age: 24.0 years
+- BMI: 30.554693424192017
+- Systolic BP: 146.96711794228682 mmHg
+- Diastolic BP: 60.0 mmHg
+- Hemoglobin: 12.610369920969331
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.225680589415822
+- Synthetic Head Circumference: 20.40781703404789
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is High."
+138,"Patient ID: 138
+- Age: 41.0 years
+- BMI: 31.632556584272784
+- Systolic BP: 129.5275594009891 mmHg
+- Diastolic BP: 100.0 mmHg
+- Hemoglobin: 11.66418576577614
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.284462663313866
+- Synthetic Head Circumference: 20.842751911980397
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+139,"Patient ID: 139
+- Age: 25.0 years
+- BMI: 19.209832055917104
+- Systolic BP: 152.73033094965294 mmHg
+- Diastolic BP: 60.0 mmHg
+- Hemoglobin: 12.73486670518447
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.0828938961200185
+- Synthetic Head Circumference: 20.105257479185468
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+140,"Patient ID: 140
+- Age: 20.0 years
+- BMI: 23.12724672488897
+- Systolic BP: 151.42155343852912 mmHg
+- Diastolic BP: 100.0 mmHg
+- Hemoglobin: 11.480436162040656
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.555480051524906
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+141,"Patient ID: 141
+- Age: 21.0 years
+- BMI: 29.05736931079568
+- Systolic BP: 136.839851697471 mmHg
+- Diastolic BP: 79.8719328937842 mmHg
+- Hemoglobin: 13.923953091179754
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.0633957373420654
+- Synthetic CRL: 7.594143369919716
+- Synthetic Head Circumference: 21.00813763982464
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+142,"Patient ID: 142
+- Age: 26.0 years
+- BMI: 31.459321509205655
+- Systolic BP: 112.60240168980135 mmHg
+- Diastolic BP: 84.74216914471846 mmHg
+- Hemoglobin: 10.24993398945145
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.456203389732138
+- Synthetic Head Circumference: 20.389451470302223
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+143,"Patient ID: 143
+- Age: 41.0 years
+- BMI: 33.08720388327227
+- Systolic BP: 120.62006354110407 mmHg
+- Diastolic BP: 79.93694124914538 mmHg
+- Hemoglobin: 9.0
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.0923449263319387
+- Synthetic CRL: 9.040443382339802
+- Synthetic Head Circumference: 20.02232647544388
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+144,"Patient ID: 144
+- Age: 24.0 years
+- BMI: 21.89161889780491
+- Systolic BP: 160.0 mmHg
+- Diastolic BP: 97.13508425385936 mmHg
+- Hemoglobin: 11.6348408196272
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.2007287626177074
+- Synthetic Head Circumference: 21.516885724533104
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+145,"Patient ID: 145
+- Age: 31.0 years
+- BMI: 25.281885726099286
+- Systolic BP: 133.9210583644922 mmHg
+- Diastolic BP: 71.46831886985642 mmHg
+- Hemoglobin: 11.681838134666332
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.050426863884958
+- Synthetic Head Circumference: 20.91010123490208
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+146,"Patient ID: 146
+- Age: 19.0 years
+- BMI: 24.118668787236015
+- Systolic BP: 119.12509278859852 mmHg
+- Diastolic BP: 68.42536880028709 mmHg
+- Hemoglobin: 12.675255800125203
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.367305983932155
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is High."
+147,"Patient ID: 147
+- Age: 36.0 years
+- BMI: 31.55122380162691
+- Systolic BP: 101.38502055273368 mmHg
+- Diastolic BP: 64.0565026900857 mmHg
+- Hemoglobin: 11.840557322946395
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.239699984574676
+- Synthetic Head Circumference: 20.97417105282123
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+148,"Patient ID: 148
+- Age: 39.0 years
+- BMI: 19.0
+- Systolic BP: 155.98903453400533 mmHg
+- Diastolic BP: 68.6863318481609 mmHg
+- Hemoglobin: 12.23387153875472
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.0622367249053069
+- Synthetic CRL: 8.10371286723414
+- Synthetic Head Circumference: 20.838331547324174
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+149,"Patient ID: 149
+- Age: 18.0 years
+- BMI: 20.623493044430923
+- Systolic BP: 136.86457045901926 mmHg
+- Diastolic BP: 68.409238215394 mmHg
+- Hemoglobin: 11.07436198804768
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.370223560359865
+- Synthetic Head Circumference: 20.94210534862553
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+150,"Patient ID: 150
+- Age: 22.0 years
+- BMI: 22.560035218835345
+- Systolic BP: 94.60181557987198 mmHg
+- Diastolic BP: 84.7577302666958 mmHg
+- Hemoglobin: 10.508891749942949
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.56707656976148
+- Synthetic Head Circumference: 21.41339167305621
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+151,"Patient ID: 151
+- Age: 42.0 years
+- BMI: 24.48000302954156
+- Systolic BP: 153.41858650936575 mmHg
+- Diastolic BP: 100.0 mmHg
+- Hemoglobin: 11.077289718323351
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.122696965521807
+- Synthetic Head Circumference: 21.677189717350323
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+152,"Patient ID: 152
+- Age: 38.0 years
+- BMI: 19.0
+- Systolic BP: 115.99395628548922 mmHg
+- Diastolic BP: 71.30841427339494 mmHg
+- Hemoglobin: 11.790731728237764
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.28208788663032
+- Synthetic Head Circumference: 21.662623825883
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+153,"Patient ID: 153
+- Age: 23.0 years
+- BMI: 27.80766982899678
+- Systolic BP: 150.94569629362806 mmHg
+- Diastolic BP: 62.44491214041484 mmHg
+- Hemoglobin: 10.152171205807576
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.1393851176409
+- Synthetic Head Circumference: 20.380413246131987
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+154,"Patient ID: 154
+- Age: 38.0 years
+- BMI: 19.0
+- Systolic BP: 153.97867288924635 mmHg
+- Diastolic BP: 71.52496523405331 mmHg
+- Hemoglobin: 12.279185770894088
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.35089582803689
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+155,"Patient ID: 155
+- Age: 23.0 years
+- BMI: 31.64934074235857
+- Systolic BP: 132.10655673827637 mmHg
+- Diastolic BP: 86.62699509116935 mmHg
+- Hemoglobin: 11.546697847927616
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.593718992592329
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+156,"Patient ID: 156
+- Age: 37.0 years
+- BMI: 25.402149094659137
+- Systolic BP: 118.43294755935476 mmHg
+- Diastolic BP: 72.25100743872346 mmHg
+- Hemoglobin: 11.544588023613509
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.076956953931133
+- Synthetic Head Circumference: 22.153172862400552
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+157,"Patient ID: 157
+- Age: 40.0 years
+- BMI: 34.89408045821474
+- Systolic BP: 133.27049886849744 mmHg
+- Diastolic BP: 66.49468287952946 mmHg
+- Hemoglobin: 12.043737071035904
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.339362641697632
+- Synthetic Head Circumference: 22.186145254456324
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+158,"Patient ID: 158
+- Age: 30.0 years
+- BMI: 25.651384229048567
+- Systolic BP: 109.60408905417307 mmHg
+- Diastolic BP: 70.96047001420732 mmHg
+- Hemoglobin: 10.198248932449523
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.248185463302053
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+159,"Patient ID: 159
+- Age: 45.0 years
+- BMI: 24.664067521169624
+- Systolic BP: 145.19660602938373 mmHg
+- Diastolic BP: 89.85632034590651 mmHg
+- Hemoglobin: 12.694814355142247
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.4278104454172
+- Synthetic Head Circumference: 20.490711203487837
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+160,"Patient ID: 160
+- Age: 36.0 years
+- BMI: 31.4370084403096
+- Systolic BP: 124.24861000393273 mmHg
+- Diastolic BP: 80.10637400970053 mmHg
+- Hemoglobin: 11.029506351952236
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 6.872553026882848
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+161,"Patient ID: 161
+- Age: 29.0 years
+- BMI: 24.290704230136747
+- Systolic BP: 123.70281037976387 mmHg
+- Diastolic BP: 86.8452500639385 mmHg
+- Hemoglobin: 9.42732609104209
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.0591125160493895
+- Synthetic CRL: 7.473933686400958
+- Synthetic Head Circumference: 20.749517537022086
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+162,"Patient ID: 162
+- Age: 45.0 years
+- BMI: 25.625781061267453
+- Systolic BP: 122.6857601421279 mmHg
+- Diastolic BP: 94.50955197888902 mmHg
+- Hemoglobin: 11.121560138759689
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.0755043727792895
+- Synthetic CRL: 8.270981508312373
+- Synthetic Head Circumference: 21.449956883372657
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+163,"Patient ID: 163
+- Age: 23.0 years
+- BMI: 28.52074442509016
+- Systolic BP: 149.32500363237352 mmHg
+- Diastolic BP: 95.38638595262805 mmHg
+- Hemoglobin: 10.636514361109151
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.289263278388607
+- Synthetic Head Circumference: 20.685647327290862
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+164,"Patient ID: 164
+- Age: 19.0 years
+- BMI: 19.0
+- Systolic BP: 148.80392502747523 mmHg
+- Diastolic BP: 81.06108151882425 mmHg
+- Hemoglobin: 12.18299703464188
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.067694822019846
+- Synthetic CRL: 8.054798559293621
+- Synthetic Head Circumference: 21.218402647063428
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+165,"Patient ID: 165
+- Age: 44.0 years
+- BMI: 37.95855664683924
+- Systolic BP: 119.80523488668187 mmHg
+- Diastolic BP: 60.42844842224712 mmHg
+- Hemoglobin: 12.481921297914852
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.186838152253255
+- Synthetic Head Circumference: 20.979324838717503
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+166,"Patient ID: 166
+- Age: 24.0 years
+- BMI: 20.593361079846733
+- Systolic BP: 135.85337782991945 mmHg
+- Diastolic BP: 97.96870023509464 mmHg
+- Hemoglobin: 11.947854514548732
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.570396806970614
+- Synthetic Head Circumference: 20.015268638484308
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+167,"Patient ID: 167
+- Age: 19.0 years
+- BMI: 27.346773946928263
+- Systolic BP: 144.83436613644105 mmHg
+- Diastolic BP: 78.34213316133777 mmHg
+- Hemoglobin: 12.6708927192088
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.532391157675135
+- Synthetic Head Circumference: 20.97783205553884
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+168,"Patient ID: 168
+- Age: 28.0 years
+- BMI: 25.526095794747658
+- Systolic BP: 118.2649116407472 mmHg
+- Diastolic BP: 84.91605482293434 mmHg
+- Hemoglobin: 11.579631165626356
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.305653920389137
+- Synthetic Head Circumference: 21.21538301850381
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+169,"Patient ID: 169
+- Age: 26.0 years
+- BMI: 19.0
+- Systolic BP: 114.39703089049004 mmHg
+- Diastolic BP: 67.80643194122926 mmHg
+- Hemoglobin: 12.983879528336182
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.201277263761301
+- Synthetic Head Circumference: 21.15543438288721
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+170,"Patient ID: 170
+- Age: 38.0 years
+- BMI: 19.0
+- Systolic BP: 114.38616942992267 mmHg
+- Diastolic BP: 72.26292507196912 mmHg
+- Hemoglobin: 12.321662965304888
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.0543922965415468
+- Synthetic CRL: 7.365413908524493
+- Synthetic Head Circumference: 21.39054620044466
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+171,"Patient ID: 171
+- Age: 28.0 years
+- BMI: 30.12690325228079
+- Systolic BP: 146.26762609160616 mmHg
+- Diastolic BP: 66.22224313106453 mmHg
+- Hemoglobin: 9.254350819382562
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.23176891034152
+- Synthetic Head Circumference: 20.595247304440992
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Medium."
+172,"Patient ID: 172
+- Age: 24.0 years
+- BMI: 26.1782739605934
+- Systolic BP: 143.8485616738738 mmHg
+- Diastolic BP: 100.0 mmHg
+- Hemoglobin: 12.705321440012936
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.224649345516322
+- Synthetic Head Circumference: 21.84697502123681
+- Predicted Risk Level: High
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+173,"Patient ID: 173
+- Age: 21.0 years
+- BMI: 20.024202880194892
+- Systolic BP: 111.80056000626134 mmHg
+- Diastolic BP: 88.22448337724686 mmHg
+- Hemoglobin: 12.424975915468677
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.51602003441005
+- Synthetic Head Circumference: 20.605684253219472
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+174,"Patient ID: 174
+- Age: 36.0 years
+- BMI: 32.6385150484297
+- Systolic BP: 145.37234782106927 mmHg
+- Diastolic BP: 62.13705180382893 mmHg
+- Hemoglobin: 13.38987932878596
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.398393078313052
+- Synthetic Head Circumference: 21.443250676616373
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+175,"Patient ID: 175
+- Age: 28.0 years
+- BMI: 27.83707550250774
+- Systolic BP: 156.72899335552944 mmHg
+- Diastolic BP: 65.82155496024528 mmHg
+- Hemoglobin: 11.047175653958265
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.119137061618709
+- Synthetic Head Circumference: 20.461002368515608
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+176,"Patient ID: 176
+- Age: 39.0 years
+- BMI: 29.00099994900522
+- Systolic BP: 133.84016444032528 mmHg
+- Diastolic BP: 80.1015660103257 mmHg
+- Hemoglobin: 11.688134523983503
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.0611260671862518
+- Synthetic CRL: 8.000649409293974
+- Synthetic Head Circumference: 21.77468111681729
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+177,"Patient ID: 177
+- Age: 45.0 years
+- BMI: 22.46345264887549
+- Systolic BP: 146.17528863920305 mmHg
+- Diastolic BP: 60.037890274596606 mmHg
+- Hemoglobin: 12.925488318249982
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.617703486553562
+- Synthetic Head Circumference: 20.01713283659205
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+178,"Patient ID: 178
+- Age: 28.0 years
+- BMI: 19.84327787535109
+- Systolic BP: 117.15427823462356 mmHg
+- Diastolic BP: 89.75471258358857 mmHg
+- Hemoglobin: 11.670505314053312
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.059043771374648
+- Synthetic Head Circumference: 21.874682776504542
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+179,"Patient ID: 179
+- Age: 31.0 years
+- BMI: 28.873046921960835
+- Systolic BP: 97.96717495880756 mmHg
+- Diastolic BP: 83.3305429658422 mmHg
+- Hemoglobin: 11.39700776261004
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.482738736741723
+- Synthetic Head Circumference: 20.6723062225973
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, normal blood pressure, 
+and no known comorbidities. Risk level is Low."
+180,"Patient ID: 180
+- Age: 19.0 years
+- BMI: 21.388136748242182
+- Systolic BP: 140.09693171291102 mmHg
+- Diastolic BP: 94.00885205190252 mmHg
+- Hemoglobin: 10.949570816018474
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.156471015384776
+- Synthetic Head Circumference: 23.32182334424047
+- Predicted Risk Level: High
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is High."
+181,"Patient ID: 181
+- Age: 45.0 years
+- BMI: 21.446690860304837
+- Systolic BP: 132.7220602071979 mmHg
+- Diastolic BP: 63.50815517230721 mmHg
+- Hemoglobin: 11.864018140833233
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.594377817375425
+- Synthetic Head Circumference: 20.34853101363888
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+182,"Patient ID: 182
+- Age: 40.0 years
+- BMI: 24.43896524313976
+- Systolic BP: 160.0 mmHg
+- Diastolic BP: 83.96612031177753 mmHg
+- Hemoglobin: 10.348461039217224
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.0006837345052535
+- Synthetic Head Circumference: 20.908761727405142
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+183,"Patient ID: 183
+- Age: 45.0 years
+- BMI: 22.74334082065849
+- Systolic BP: 107.4854809115328 mmHg
+- Diastolic BP: 80.40256237530687 mmHg
+- Hemoglobin: 11.029504459236753
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.136050739720961
+- Synthetic Head Circumference: 21.551879091569106
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+184,"Patient ID: 184
+- Age: 33.0 years
+- BMI: 19.0
+- Systolic BP: 118.92864299816654 mmHg
+- Diastolic BP: 71.28394423413962 mmHg
+- Hemoglobin: 13.36186308968085
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.1034745275080174
+- Synthetic CRL: 9.509863912132788
+- Synthetic Head Circumference: 23.095021971421872
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+185,"Patient ID: 185
+- Age: 28.0 years
+- BMI: 21.38703903135998
+- Systolic BP: 136.76692666747175 mmHg
+- Diastolic BP: 63.06350666032896 mmHg
+- Hemoglobin: 10.89129943834605
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.696626020398188
+- Synthetic Head Circumference: 21.19425026080514
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+186,"Patient ID: 186
+- Age: 35.0 years
+- BMI: 27.848862980328427
+- Systolic BP: 126.50120433680624 mmHg
+- Diastolic BP: 75.69952435951768 mmHg
+- Hemoglobin: 11.892916148288332
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.278294077735489
+- Synthetic Head Circumference: 20.62175736879217
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+187,"Patient ID: 187
+- Age: 39.0 years
+- BMI: 25.487848889973737
+- Systolic BP: 128.25137618158445 mmHg
+- Diastolic BP: 76.03913694394502 mmHg
+- Hemoglobin: 10.755258526909286
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.011350173146642
+- Synthetic Head Circumference: 20.840374322091694
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+188,"Patient ID: 188
+- Age: 36.0 years
+- BMI: 27.935681731793984
+- Systolic BP: 105.33387009190106 mmHg
+- Diastolic BP: 94.92968466853247 mmHg
+- Hemoglobin: 10.691269945607385
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.533468858251864
+- Synthetic Head Circumference: 21.843028621239057
+- Predicted Risk Level: Medium
+
+Summary: This patient has high BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+189,"Patient ID: 189
+- Age: 44.0 years
+- BMI: 25.553190118253504
+- Systolic BP: 125.99207160937212 mmHg
+- Diastolic BP: 87.46281433093583 mmHg
+- Hemoglobin: 10.297618314396194
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.209405589790204
+- Synthetic Head Circumference: 21.04294117205071
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+190,"Patient ID: 190
+- Age: 21.0 years
+- BMI: 19.01937757755461
+- Systolic BP: 141.8478816903783 mmHg
+- Diastolic BP: 84.9851224046061 mmHg
+- Hemoglobin: 12.976098747167686
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.01070059989692
+- Synthetic Head Circumference: 21.37460833524192
+- Predicted Risk Level: Medium
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Medium."
+191,"Patient ID: 191
+- Age: 39.0 years
+- BMI: 22.98685084814646
+- Systolic BP: 119.28878388993516 mmHg
+- Diastolic BP: 60.38105993693761 mmHg
+- Hemoglobin: 12.464392882869875
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.361649819601603
+- Synthetic Head Circumference: 20.884831016012413
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+192,"Patient ID: 192
+- Age: 21.0 years
+- BMI: 22.860996476663143
+- Systolic BP: 90.0 mmHg
+- Diastolic BP: 64.60415895796991 mmHg
+- Hemoglobin: 11.054146914430357
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.356145239425217
+- Synthetic Head Circumference: 21.69852566844073
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+193,"Patient ID: 193
+- Age: 45.0 years
+- BMI: 22.948628885223822
+- Systolic BP: 146.8992612218744 mmHg
+- Diastolic BP: 68.58121882956608 mmHg
+- Hemoglobin: 11.156537250606132
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.002046710649934
+- Synthetic Head Circumference: 20.001614775295437
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
+194,"Patient ID: 194
+- Age: 27.0 years
+- BMI: 21.57365337245108
+- Systolic BP: 110.16875855394645 mmHg
+- Diastolic BP: 71.45878642190979 mmHg
+- Hemoglobin: 13.366511902613803
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.2592083691791185
+- Synthetic Head Circumference: 21.462550378162465
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+195,"Patient ID: 195
+- Age: 29.0 years
+- BMI: 33.04652026431652
+- Systolic BP: 133.54868289907844 mmHg
+- Diastolic BP: 93.66976198297424 mmHg
+- Hemoglobin: 10.210538967127702
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.432974321712169
+- Synthetic Head Circumference: 20.77515527530161
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+196,"Patient ID: 196
+- Age: 41.0 years
+- BMI: 22.210088666757805
+- Systolic BP: 125.72969049470792 mmHg
+- Diastolic BP: 71.57556202364832 mmHg
+- Hemoglobin: 11.152523903302551
+- Diabetes: No
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.183219098883312
+- Synthetic Head Circumference: 21.601655556225584
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+197,"Patient ID: 197
+- Age: 36.0 years
+- BMI: 27.42448531066133
+- Systolic BP: 143.46217207764207 mmHg
+- Diastolic BP: 95.46128593847034 mmHg
+- Hemoglobin: 12.075292851921548
+- Diabetes: Yes
+- Hypertension: No
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.275870507702706
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has high BMI, elevated blood pressure, 
+and presence of comorbidities. Risk level is Low."
+198,"Patient ID: 198
+- Age: 26.0 years
+- BMI: 19.0
+- Systolic BP: 115.57421747635009 mmHg
+- Diastolic BP: 68.24418490741374 mmHg
+- Hemoglobin: 9.496482505354876
+- Diabetes: Yes
+- Hypertension: Yes
+- Fetal Growth Index: 0.05
+- Synthetic CRL: 7.091788507948605
+- Synthetic Head Circumference: 20.0
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, normal blood pressure, 
+and presence of comorbidities. Risk level is Low."
+199,"Patient ID: 199
+- Age: 30.0 years
+- BMI: 19.0
+- Systolic BP: 128.25503375839335 mmHg
+- Diastolic BP: 87.153494237448 mmHg
+- Hemoglobin: 9.9846614860373
+- Diabetes: No
+- Hypertension: No
+- Fetal Growth Index: 0.0751204709691908
+- Synthetic CRL: 8.230822523788618
+- Synthetic Head Circumference: 22.170043791491278
+- Predicted Risk Level: Low
+
+Summary: This patient has normal BMI, elevated blood pressure, 
+and no known comorbidities. Risk level is Low."
